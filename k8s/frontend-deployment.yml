@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: 
+  name: frontend-td-app
 spec:
-  replicas: 
+  replicas: 4
   selector:
     matchLabels:
-      app: 
+      app: td-app
   template:
     metadata:
       labels:
-        app: 
+        app: td-app
     spec:
       containers:
-      - name: 
-        image: 
+      - name: container-frontend-td-app
+        image: nginx:latest
