@@ -6,11 +6,11 @@ spec:
   replicas: 4
   selector:
     matchLabels:
-      app: td-app
+      app: frontend-td-app
   template:
     metadata:
       labels:
-        app: td-app
+        app: frontend-td-app
     spec:
       containers:
       - name: container-frontend-td-app
