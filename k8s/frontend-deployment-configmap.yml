@@ -15,7 +15,7 @@ spec:
       containers:
       - name: container-frontend-td-app
         image: nginx:latest
-        env:
+        env: PROFESOR
         - name: 
           valueFrom:
             configMapKeyRef:
